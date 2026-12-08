@@ -118,7 +118,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
         </div>
 
         {/* 3 Projects Grid - Responsive across Mobile, Tablet, and Desktop */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
           {filteredProjects.map((project, idx) => {
             const title = lang === 'sv' ? project.svTitle : lang === 'zh' ? project.title : project.enTitle;
             const categoryLabel = lang === 'sv' ? project.svCategoryLabel : lang === 'zh' ? project.categoryLabel : project.enCategoryLabel;
@@ -129,10 +129,10 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
             return (
               <article
                 key={project.id}
-                className="group rounded-2xl bg-white dark:bg-slate-900/60 border border-slate-200/80 dark:border-slate-800/80 hover:border-slate-400 dark:hover:border-slate-600 hover:shadow-lg transition-all flex flex-col justify-between"
+                className="group overflow-hidden rounded-2xl bg-white dark:bg-slate-900/60 border border-slate-200/80 dark:border-slate-800/80 hover:border-slate-400 dark:hover:border-slate-600 hover:shadow-lg transition-all flex flex-col justify-between"
               >
                 {/* Visual Media Container with accessible overlay button */}
-                <div className="relative w-full h-52 sm:h-56 overflow-hidden bg-slate-100 dark:bg-slate-950">
+                <div className="relative w-full h-52 sm:h-56 overflow-hidden rounded-t-2xl bg-slate-100 dark:bg-slate-950">
                   <img
                     src={project.image}
                     alt={`Preview of ${title}`}

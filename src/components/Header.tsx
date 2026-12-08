@@ -305,9 +305,9 @@ export const Header: React.FC<HeaderProps> = ({
                     setMobileMenuOpen(false);
                     onOpenChat();
                   }}
-                  className="w-full flex items-center gap-2 py-2 px-3 text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/40 rounded-lg font-semibold text-left"
+                  className="w-full flex items-center gap-2 py-2 px-3 text-emerald-800 dark:text-emerald-200 bg-emerald-50 dark:bg-emerald-950/60 rounded-lg font-semibold text-left"
                 >
-                  <Bot className="w-4 h-4" />
+                  <Bot className="w-4 h-4" aria-hidden="true" />
                   <span>{navLabels.askAi} ({lang === 'sv' ? 'Chattassistent' : lang === 'zh' ? '智能问答' : 'Gemini AI Assistant'})</span>
                 </button>
               </li>
@@ -315,7 +315,7 @@ export const Header: React.FC<HeaderProps> = ({
                 <a
                   href="#about"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="block py-1.5 text-slate-700 dark:text-slate-200 hover:text-slate-900"
+                  className="block py-1.5 text-slate-700 dark:text-slate-200 hover:text-slate-900 dark:hover:text-white"
                 >
                   {navLabels.about}
                 </a>
@@ -324,7 +324,7 @@ export const Header: React.FC<HeaderProps> = ({
                 <a
                   href="#projects"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="block py-1.5 text-slate-700 dark:text-slate-200 hover:text-slate-900"
+                  className="block py-1.5 text-slate-700 dark:text-slate-200 hover:text-slate-900 dark:hover:text-white"
                 >
                   {navLabels.projects}
                 </a>
@@ -333,7 +333,7 @@ export const Header: React.FC<HeaderProps> = ({
                 <a
                   href="#experience"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="block py-1.5 text-slate-700 dark:text-slate-200 hover:text-slate-900"
+                  className="block py-1.5 text-slate-700 dark:text-slate-200 hover:text-slate-900 dark:hover:text-white"
                 >
                   {navLabels.experience}
                 </a>
@@ -342,7 +342,7 @@ export const Header: React.FC<HeaderProps> = ({
                 <a
                   href="#skills"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="block py-1.5 text-slate-700 dark:text-slate-200 hover:text-slate-900"
+                  className="block py-1.5 text-slate-700 dark:text-slate-200 hover:text-slate-900 dark:hover:text-white"
                 >
                   {navLabels.skills}
                 </a>
@@ -351,7 +351,7 @@ export const Header: React.FC<HeaderProps> = ({
                 <a
                   href="#contact"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="block py-1.5 text-slate-700 dark:text-slate-200 hover:text-slate-900"
+                  className="block py-1.5 text-slate-700 dark:text-slate-200 hover:text-slate-900 dark:hover:text-white"
                 >
                   {navLabels.contact}
                 </a>
